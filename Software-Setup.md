@@ -39,3 +39,5 @@ This section describes the process of collecting, synchronizing, and cleaning th
   - [`audioVisualization.ipynb`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/audioVisualization.ipynb) serves to isolate the impactful portions of audio tracks and conducts feature extraction and visualization through MFCC (Mel Frequency Cepstral Coefficients).
 
 ## Neural Network Training and Deployment
+This section describes the training of neural networks for force estimation and audio classification and the deployment of the models to the Nicla Vision.
+
