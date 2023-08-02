@@ -34,4 +34,8 @@ This section describes the process of collecting, synchronizing, and cleaning th
     - Press `'p'` to pause recording
     - Press `'q'` to exit program
 
+- <u>Data Processing</u>
+  - [`audio.ipynb`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/audio.ipynb) focuses on constructing data loading structures by creating data corresponding to its respective class folder. Additionally, it performs audio data analysis using power spectrum
+  - [`audioVisualization.ipynb`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/audioVisualization.ipynb) serves to isolate the impactful portions of audio tracks and conducts feature extraction and visualization through MFCC (Mel Frequency Cepstral Coefficients).
+
 ## Neural Network Training and Deployment
