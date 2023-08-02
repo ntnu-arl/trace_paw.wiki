@@ -27,6 +27,11 @@ This section describes the process of collecting, synchronizing, and cleaning th
 
 ### For sound-based terrain recognition
 - <u>Data Collection</u>
-  - Run `soundCollection.py` to collect the data.
+  - Run [`soundCollection.py`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/soundCollection.py) to collect the data, while execute the [`sensors/NiclaVision/device_code/sound/main.py`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/sensors/NiclaVision/device_code/sound/main.py) script on the Nicla Vision.
+  - Set variables — `outputPath`, `Nicla Vision COM Port`, and `desired terrain classes` inside `soundCollection.py`
+  - Manage the recording with keyboard commands as follows:
+    - Press `'r'` to start recording
+    - Press `'p'` to pause recording
+    - Press `'q'` to exit program
 
 ## Neural Network Training and Deployment
