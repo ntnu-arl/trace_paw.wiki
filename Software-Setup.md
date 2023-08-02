@@ -11,17 +11,22 @@ This section describes the process of collecting, synchronizing, and cleaning th
 - <u>Data Collection</u>
   - Run [`dataCollection.py`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/dataCollection.py) on the host computer while upload the [`sensors/NiclaVision/device_code/image/main.py`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/sensors/NiclaVision/device_code/image/main.py) on the Nicla Vision.
   - **Note**: Before you execute the above `dataCollection.py`, please set the following variables according to your PC setup:
-    - outputPath: path to the desired output directory
-    - Nicla Vision COM port
-    - pathCalMatrix: path to the calibration matrix for the external camera that you use
-    - pathDistCoeff: path to the distortion coefficients for the external camera that you use
-    - aruco_dct_type(i.e. DICT_5X5_100)
+    - `outputPath`: path to the desired output directory
+    - `Nicla Vision COM port`
+    - `pathCalMatrix`: path to the calibration matrix for the external camera that you use
+    - `pathDistCoeff`: path to the distortion coefficients for the external camera that you use
+    - `aruco_dct_type`(i.e. DICT_5X5_100)
+  - Manage the recording with keyboard commands as follows:
+    - Press `'r'` to start recording
+    - Press `'p'` to pause recording
+    - Press `'q'` to exit program
 
 - <u>Data Cleaning and Processing</u>
   - Run [`dataCleaning.py`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/dataCleaning.py) to clean the data(remove data for the configurations where two aruco markers are not visible, extract relative paw-platform orientation and normalize the force output between 0 and 1). This returns a new `.csv` file.
 
 
 ### For sound-based terrain recognition
-
+- <u>Data Collection</u>
+  - Run `soundCollection.py` to collect the data.
 
 ## Neural Network Training and Deployment
