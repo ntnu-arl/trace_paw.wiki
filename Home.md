@@ -7,14 +7,14 @@ This wiki provides detailed information on to reuse and reproduce the functional
 TRACEPaw is a shoe designed with a compliant hemispherical point foot, housing a microcamera, microphone, and microcontroller. It utilizes simple supervised learning techniques to estimate contact force and direction and identify the terrain underneath and employs real-time edge processing, all while maintaining ease of fabrication and scalability.
 
 ## Table of Contents
-- [**Mechatronics**]()
-  * [CAD and Fabrication]()
-  * [Electronics]()
+- [**Mechatronics**](https://github.com/ntnu-arl/trace_paw/wiki/Mechatronics)
+  * [CAD and Fabrication](https://github.com/ntnu-arl/trace_paw/wiki/Mechatronics#cad-and-fabrication)
+  * [Electronics](https://github.com/ntnu-arl/trace_paw/wiki/Mechatronics#electronics)
 
-- [**Software Setup**]()
-  * [Setting up Nicla Vision]()
-  * [Data Collection and Cleaning]()
-  * [Neural Network Training and Deployment]()
+- [**Software Setup**](https://github.com/ntnu-arl/trace_paw/wiki/Software-Setup)
+  * [Setting up Nicla Vision](https://github.com/ntnu-arl/trace_paw/wiki/Software-Setup#setting-up-nicla-vision)
+  * [Data Collection and Cleaning](https://github.com/ntnu-arl/trace_paw/wiki/Software-Setup#data-collection-and-cleaning)
+  * [Neural Network Training and Deployment](https://github.com/ntnu-arl/trace_paw/wiki/Software-Setup#neural-network-training-and-deployment)
 
 ## Contact
 Please contact us for any questions:
