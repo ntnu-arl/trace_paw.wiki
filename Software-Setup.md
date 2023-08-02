@@ -41,3 +41,12 @@ This section describes the process of collecting, synchronizing, and cleaning th
 ## Neural Network Training and Deployment
 This section describes the training of neural networks for force estimation and audio classification and the deployment of the models to the Nicla Vision.
 
+### Training
+- [`forceEstimation.ipynb`](https://github.com/ntnu-arl/trace_paw_dev/blob/main/NeuralNetwork/forceEstimation.ipynb): provides insights into the preprocessing, analyzing done to the image data to calculate forces, detailing the hyperparameter searches done
+- [`audioClassification.ipynb`](https://github.com/ntnu-arl/trace_paw_dev/blob/main/NeuralNetwork/audioClassification.ipynb): handles audio data and facilitates terrain classification tasks using different supervised learning techniques.
+- The [folder](https://github.com/ntnu-arl/trace_paw_dev/tree/main/NeuralNetwork) also contains various scripts to plot the results obtained.
+
+### Model Deployment on Nicla Vision
+- Running the saved ML models on Nicla Vision requires us to port the models to TensorFlowLite(`TFLite`). The [`port_tflite.py`](https://github.com/ntnu-arl/trace_paw_dev/blob/main/NeuralNetwork/port_tflite.py) does the same job. In order to preserve the accuracy of the models, the validated models haven't been quantized. In case you need to quantize them, please refer to the comments provided inside the same script.  
+
+
