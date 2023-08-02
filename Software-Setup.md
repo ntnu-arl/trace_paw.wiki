@@ -6,17 +6,22 @@
 
 ## Data Collection and Cleaning
 This section describes the process of collecting, synchronizing, and cleaning the data from various sensors for vision-based force estimation and terrain recognition.
-### Data collection for vision-based force estimation
-- Run [`dataCollection.py`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/dataCollection.py) on the host computer while upload the [`sensors/NiclaVision/device_code/image/main.py`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/sensors/NiclaVision/device_code/image/main.py) on the Nicla Vision.
-- **Note**: Before you execute the above `dataCollection.py`, please set the following variables according to your PC setup:
-  - outputPath: path to the desired output directory
-  - Nicla Vision COM port
-  - pathCalMatrix: path to the calibration matrix for the external camera that you use
-  - pathDistCoeff: path to the distortion coefficients for the external camera that you use
-  - aruco_dct_type(i.e. DICT_5X5_100)
+
+### For vision-based force estimation
+- <u>Data Collection</u>
+  - Run [`dataCollection.py`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/dataCollection.py) on the host computer while upload the [`sensors/NiclaVision/device_code/image/main.py`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/sensors/NiclaVision/device_code/image/main.py) on the Nicla Vision.
+  - **Note**: Before you execute the above `dataCollection.py`, please set the following variables according to your PC setup:
+    - outputPath: path to the desired output directory
+    - Nicla Vision COM port
+    - pathCalMatrix: path to the calibration matrix for the external camera that you use
+    - pathDistCoeff: path to the distortion coefficients for the external camera that you use
+    - aruco_dct_type(i.e. DICT_5X5_100)
+
+- <u>Data Cleaning and Processing</u>
+  - Run [`dataCleaning.py`](https://github.com/ntnu-arl/trace_paw/blob/main/SmartPawDataset/dataCleaning.py) to clean the data(remove data for the configurations where two aruco markers are not visible, extract relative paw-platform orientation and normalize the force output between 0 and 1). This returns a new `.csv` file.
 
 
-### Data collection for sound-based terrain recognition
+### For sound-based terrain recognition
 
 
 ## Neural Network Training and Deployment
