@@ -7,11 +7,11 @@ This wiki provides detailed information on to reuse and reproduce the functional
 TRACEPaw is a shoe designed with a compliant hemispherical point foot, housing a microcamera, microphone, and microcontroller. It utilizes simple supervised learning techniques to estimate contact force and direction and identify the terrain underneath and employs real-time edge processing, all while maintaining ease of fabrication and scalability.
 
 ## Table of Contents
-- Mechatronics
+- [**Mechatronics**]()
   * [CAD and Fabrication]()
   * [Electronics]()
 
-- Software Setup
+- [**Software Setup**]()
   * [Setting up Nicla Vision]()
   * [Data Collection and Cleaning]()
   * [Neural Network Training and Deployment]()
