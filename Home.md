@@ -15,6 +15,7 @@ TRACEPaw is a shoe designed with a compliant hemispherical point foot, housing a
   * [Setting up Nicla Vision](https://github.com/ntnu-arl/trace_paw/wiki/Software-Setup#setting-up-nicla-vision)
   * [Data Collection and Cleaning](https://github.com/ntnu-arl/trace_paw/wiki/Software-Setup#data-collection-and-cleaning)
   * [Neural Network Training and Deployment](https://github.com/ntnu-arl/trace_paw/wiki/Software-Setup#neural-network-training-and-deployment)
+- [**Training & Test Dataset**](https://github.com/ntnu-arl/trace_paw/wiki/Training-&-Test-Dataset)
 
 ## Contact
 Please contact us for any questions:
