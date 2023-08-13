@@ -16,6 +16,7 @@ TRACEPaw is a shoe designed with a compliant hemispherical point foot, housing a
   * [Data Collection and Cleaning](https://github.com/ntnu-arl/trace_paw/wiki/Software-Setup#data-collection-and-cleaning)
   * [Neural Network Training and Deployment](https://github.com/ntnu-arl/trace_paw/wiki/Software-Setup#neural-network-training-and-deployment)
 - [**Training & Test Dataset**](https://github.com/ntnu-arl/trace_paw/wiki/Training-&-Test-Dataset)
+- [**Pretrained Models**](https://github.com/ntnu-arl/trace_paw/wiki/Pretrained-Models)
 
 ## Contact
 Please contact us for any questions:
