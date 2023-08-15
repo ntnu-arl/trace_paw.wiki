@@ -47,6 +47,7 @@ This section describes the training of neural networks for force estimation and 
 - The [folder](https://github.com/ntnu-arl/trace_paw/tree/main/NeuralNetwork) also contains various scripts to plot the results obtained.
 
 ### Model Deployment on Nicla Vision
-- Running the saved ML models on Nicla Vision requires us to port the models to TensorFlowLite(`TFLite`). The [`port_tflite.py`](https://github.com/ntnu-arl/trace_paw/blob/main/NeuralNetwork/port_tflite.py) does the same job. In order to preserve the accuracy of the models, the validated models haven't been quantized. In case you need to quantize them, please refer to the comments provided inside the same script.  
+- Running the saved ML models on Nicla Vision requires us to port the models to TensorFlowLite(`TFLite`). The [`port_tflite.py`](https://github.com/ntnu-arl/trace_paw/blob/main/NeuralNetwork/port_tflite.py) does the same job. In order to preserve the accuracy of the models, the validated models haven't been quantized. If you need to quantize them, please refer to the comments in the same script.  
+- After porting the model to TFLite, transfer it into the storage memory of the Nicla Vision and use the [`MCU_Testcode.py`](https://github.com/ntnu-arl/trace_paw/blob/main/MCU_Testcode.py) script in the repository with OpenMV IDE to execute the models.
 
 
